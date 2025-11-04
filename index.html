@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blacking falis - Мои проекты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="channel-name">Blacking falis</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="projects-title">Мои проекты</h2>
+            <div class="projects-grid">
+                <!-- Проект 1 с фоновой картинкой -->
+                <div class="project-card full-image-project" style="background-image: url('proj1.png')">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <h3>Lightshot Downloader</h3>
+                        <p>Парсер скриншотов</p>
+                        <a href="Lightshot.html" class="project-btn">Перейти к проекту</a>
+                    </div>
+                </div>
+
+                <div class="project-card full-image-project" style="background-image: url('')">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <h3>ещё в разработке</h3>
+                        <p>ещё в разработке</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Кнопки предупреждений -->
+    <div class="warning-buttons">
+        <div class="warning-buttons-container">
+            <button class="warning-btn police" onclick="openModal('police')">
+                ⚠️ Для полиции
+                <span class="warning-text">Информация о законности проектов</span>
+            </button>
+            
+            <button class="warning-btn read" onclick="openModal('read')">
+                📖 Обязательно к прочтению
+                <span class="warning-text">Правила использования проектов</span>
+            </button>
+            
+            <button class="warning-btn" onclick="openModal('viruses')">
+                🛡️ Антивирусная проверка
+                <span class="warning-text">Сайт не содержит вирусов</span>
+            </button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Blacking falis.</p>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="policeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🔒 Информация для правоохранительных органов</h3>
+                <span class="close" onclick="closeModal('police')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p><strong>Уважаемые сотрудники правоохранительных органов,</strong></p>
+                
+                <p>Данный сайт является портфолио разработчика и содержит исключительно образовательные проекты.</p>
+                
+                <p><strong>Lightshot Downloader:</strong> 
+                Данный инструмент является парсером публично доступных скриншотов. Он не взламывает, не обходит защиту и не получает несанкционированный доступ к данным. Сервис работает исключительно с публично доступными ссылками, сгенерированными самими пользователями Lightshot.</p>
+                
+                <p>Все проекты на сайте созданы в образовательных целях и демонстрируют технические возможности веб-разработки.</p>
+                
+                <p>По вопросам сотрудничества обращайтесь через официальные каналы связи.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="readModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>📖 Правила использования проектов</h3>
+                <span class="close" onclick="closeModal('read')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p><strong>Внимание! Перед использованием проектов обязательно прочтите:</strong></p>
+                
+                <p>1. <strong>Lightshot Downloader</strong> - позволяет просматривать только те скриншоты, которые пользователи сами сделали публичными через сервис Lightshot. Инструмент не предоставляет доступ к приватным данным.</p>
+                
+                <p>2. Используйте проекты исключительно в <strong>образовательных и исследовательских целях</strong>.</p>
+                
+                <p>3. Не используйте инструменты для нарушения законодательства или прав других лиц.</p>
+                
+                <p>4. Администрация не несет ответственности за неправомерное использование представленных инструментов.</p>
+                
+                <p>5. Все проекты проходят регулярную проверку на безопасность.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="virusesModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🛡️ Гарантия безопасности</h3>
+                <span class="close" onclick="closeModal('viruses')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p><strong>Гарантируем полную безопасность нашего сайта:</strong></p>
+                
+                <p>✅ <strong>Никаких вирусов:</strong> Сайт не содержит вредоносного кода</p>
+                <p>✅ <strong>Никаких троянов:</strong> Отсутствуют скрытые угрозы</p>
+                <p>✅ <strong>Никакого майнинга:</strong> Ресурсы вашего устройства в безопасности</p>
+                <p>✅ <strong>Никакого шпионажа:</strong> Мы не собираем ваши личные данные</p>
+                <p>✅ <strong>Регулярные проверки:</strong> Все проекты проходят антивирусный контроль</p>
+                
+                <p>Все представленные инструменты работают в вашем браузере и не требуют установки дополнительного ПО.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Функции для модальных окон
+        function openModal(modalType) {
+            const modal = document.getElementById(modalType + 'Modal');
+            if (modal) {
+                modal.style.display = 'block';
+            }
+        }
+
+        function closeModal(modalType) {
+            const modal = document.getElementById(modalType + 'Modal');
+            if (modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Закрытие модального окна при клике вне его
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        }
+
+        // Закрытие на Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modals = document.querySelectorAll('.modal');
+                modals.forEach(modal => {
+                    modal.style.display = 'none';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
